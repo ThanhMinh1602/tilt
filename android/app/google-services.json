@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "41222446989",
+    "project_id": "grid-rush-f885a",
+    "storage_bucket": "grid-rush-f885a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:41222446989:android:d7a5aabbca5a1a9cb927c4",
+        "android_client_info": {
+          "package_name": "com.example.tilt"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo7bmgC1dmX79PMvIuAPLkoub2KOnrs_8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
